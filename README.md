@@ -139,6 +139,14 @@
 - Full Stack Development
 - Data Structures & Algorithms
 
+## 🛠️ What I Love Building
+
+- Intelligent AI-powered applications
+- Interactive web applications
+- Automation tools
+- Real-world problem-solving projects
+- Developer productivity tools
+
 ---
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/softy0803_54456) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/komal-pandey-55b34b30b)  [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@komalPande95722) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:realkomalpandey708139@gmail.com) 
